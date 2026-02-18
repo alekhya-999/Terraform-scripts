@@ -1,0 +1,6 @@
+rgname = "rg"
+location = "eastus"
+prefix = "terraform"
+vnet_cidr_prefix = "10.20.0.0/16"
+subnet_cidr_prefix = "10.20.1.0/24"
+subnet = "subnet1"
